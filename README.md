@@ -20,5 +20,7 @@ A Python automation script that cleans up messy folders by automatically sorting
 
 ## Author
 Aakash Kumar
+
 B.Tech Computer Science Engineering Student
+
 GitHub
